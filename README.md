@@ -1,7 +1,7 @@
 # app-sauce.sh
 A custom single file script that builds a fullly functional workspace that includes TypeScript, Tailwindcss, and Webpack.
 
-Cross platform, as long as you can get a bash shell runing!!! 
+Cross-platform, as long as you can get a bash shell runing!!! 
 
 For windows be sure to install the Git Bash shell.
 
@@ -18,7 +18,7 @@ The default port is 8003 so that it does not conflict with most development mode
 
 There are no options. This is meant to be glued to your project, so the customizations will always show up, and you can reference how the project was started.
 ----
-WARNING: this will freely smash pre-existing files in your workspace.
+WARNING: this will/might freely smash pre-existing files in your workspace.
 THIS is a feature: you may freely update the script and re-run, until you feel like it is ready to go for your project.
 ----
 
@@ -31,6 +31,12 @@ npm run build
 The landing page should look something like this:
 ![README](README.png)
 
+
+## Why This?
+It suits me for my personal needs and style for my projects. It gets me going very fast and provides everything I need to roll hard on my code!
+This version is not the best architecure, but is solid!
+In the future this will be enhanced and become my app-sauce for many other frameworks.
+It will support options! And be console interactive!
 ----
 PULL REQUESTS ARE WELCOME!!!
 
