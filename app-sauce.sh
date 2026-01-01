@@ -251,6 +251,7 @@ cat > src/index.html << 'EOL'
 </body>
 </html>
 EOL
+
 echo "🚀🚀🚀    🪐index.css 🪐"
 cat > src/styles/index.css << 'EOL'
 @tailwind base;
@@ -281,7 +282,6 @@ body {
 }
 
 EOL
-
 
 echo "🚀🚀🚀    🪐index.tsx 🪐"
 cat > src/index.tsx << 'EOL'
@@ -376,6 +376,44 @@ export default App;
 
 EOL
 
+echo "🚀🚀🚀    🪐.editorconfig 🪐"
+cat > .editorconfig << 'EOL'
+# .editorconfig
+
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+end_of_line = crlf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.md]
+trim_trailing_whitespace = false
+EOL
+
+echo "🚀🚀🚀    🪐.eslint.json 🪐"
+cat > .editorconfig << 'EOL'
+# .editorconfig
+
+root = true
+
+[*]
+indent_style = space
+indent_size = 2
+end_of_line = crlf
+charset = utf-8
+trim_trailing_whitespace = true
+insert_final_newline = true
+
+[*.md]
+trim_trailing_whitespace = false
+EOL
+
+
+echo "🚀🚀🚀    🪐.gitignore 🪐"
 cat > .gitignore << 'EOL'
 # Logs
 logs
