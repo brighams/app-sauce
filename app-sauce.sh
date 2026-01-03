@@ -1,5 +1,6 @@
 #!/bin/bash
 
+git init
 npm init -y
 
 echo "🚀🚀🚀    🪐Installing React and TypeScript 🪐"
@@ -25,8 +26,8 @@ npx tsc --init
 npx tailwindcss init
 
 echo "🚀🚀🚀    🪐Creating Directory Structure 🪐"
+mkdir -p src/styles
 mkdir -p webpack
-mkdir -p src/components src/assets src/styles
 
 echo "🚀🚀🚀    🪐Creating Webpack Configuration Files 🪐"
 touch webpack/webpack.common.js

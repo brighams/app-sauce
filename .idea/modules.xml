@@ -2,7 +2,7 @@
 <project version="4">
   <component name="ProjectModuleManager">
     <modules>
-      <module fileurl="file://$PROJECT_DIR$/.idea/typescript-tailwind-webpack-sauce.iml" filepath="$PROJECT_DIR$/.idea/typescript-tailwind-webpack-sauce.iml" />
+      <module fileurl="file://$PROJECT_DIR$/.idea/app-sauce.iml" filepath="$PROJECT_DIR$/.idea/app-sauce.iml" />
     </modules>
   </component>
 </project>

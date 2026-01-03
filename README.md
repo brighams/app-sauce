@@ -31,7 +31,6 @@ npm run build
 The landing page should look something like this:
 ![README](README.png)
 
-
 ## Why This?
 It suits me for my personal needs and style for my projects. It gets me going very fast and provides everything I need to roll hard on my code!
 This version is not the best architecure, but is solid!
